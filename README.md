@@ -2,7 +2,7 @@
 
 A multi-step agent workflow that finds content problems on [prommer.net](https://prommer.net), tries to disprove each one, and publishes only what survives. Unofficial, and not affiliated with the site owner.
 
-**Result:** [docs/index.html](docs/index.html) (data: [docs/report.json](docs/report.json))
+**Result:** [live report](https://faridahmadov.github.io/prommer-site-qa/) (data: [docs/report.json](docs/report.json))
 
 | Step | Runs on | Output, and what the next step gets |
 |---|---|---|
