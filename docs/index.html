@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Site QA report: prommer.net</title>
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.55 system-ui,sans-serif;max-width:52rem;margin:0 auto;padding:2rem 1rem;overflow-wrap:anywhere}
+h1{line-height:1.2}h2{margin-top:2.5rem}
+article{border-top:1px solid #8886;padding:1rem 0}
+blockquote{margin:.5rem 0;padding:.5rem 1rem;border-left:4px solid #8888;font-family:ui-monospace,monospace;font-size:.9rem}
+.meta{font-size:.9rem}.high{color:light-dark(#b00020,#ff8a94)}.medium{color:light-dark(#8a5000,#ffc069)}
+summary{cursor:pointer;padding:.4rem 0}li{margin:.5rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Site QA report: prommer.net</h1>
+<p>Generated 2026-12-29T12:42:36.465Z by an automated pipeline. Unofficial, and not affiliated with the site owner.</p>
+<h2>How this was made</h2>
+<ol>
+<li><b>Crawl (code):</b> 169 sitemap pages and 215 further internal links checked, within robots.txt.</li>
+<li><b>Audit (agent 1):</b> 24 sampled pages read. 61 problems reported, each with a quote.</li>
+<li><b>Validate (code, then agent 2):</b> each page fetched again. 0 rejected because the quote was not there, 10 refuted by the second agent, 0 rejected by code because the agent's proof did not hold.</li>
+<li><b>Publish (code):</b> only the 51 surviving findings are listed below. Findings that quote the same text are shown once, which leaves 42 entries.</li>
+</ol>
+<h2>Confirmed content findings (51)</h2>
+<article>
+<p class="meta"><b class="high">high</b> language on <a href="https://prommer.net/fr/entrainement/calculateurs/course/pas-en-distance/">/fr/entrainement/calculateurs/course/pas-en-distance/</a>, <a href="https://prommer.net/es/entrenamiento/calculadoras/carrera/pasos-a-distancia/">/es/entrenamiento/calculadoras/carrera/pasos-a-distancia/</a></p>
+<blockquote>Converts steps to distance using stride length. Average stride: 0.71m (women), 0.78m (men). Distance = steps x stride length.</blockquote>
+<p>The methodology section and the first FAQ answer (&quot;Comment fonctionne ce calculateur ?&quot;) are in English on a French page.</p>
+<p><b>Suggested fix:</b> Translate both, e.g. &quot;Convertit les pas en distance à partir de la longueur de foulée. Foulée moyenne : 0,71 m (femmes), 0,78 m (hommes). Distance = pas × longueur de foulée.&quot;</p>
+<p class="meta"><b>Validator:</b> The page is declared French, yet the methodology paragraph and the first FAQ answer are written in English in the server-rendered HTML.</p>
+</article>
+<article>
+<p class="meta"><b class="high">high</b> stale on <a href="https://prommer.net/fr/training/hyrox/croisiere/">/fr/training/hyrox/croisiere/</a></p>
+<blockquote>Avec seulement 2 300 places disponibles et une demande très forte pour cet événement inédit, nous vous conseillons de réserver le plus tôt possible pour bénéficier de la remise early bird de 100 € et garantir votre cabine.</blockquote>
+<p>The cruise ran from 21 to 25 October 2026, more than two months ago, but the page still presents it as upcoming. It urges visitors to book, shows early bird prices and gives booking steps.</p>
+<p><b>Suggested fix:</b> State clearly at the top that the October 2026 cruise has taken place. Remove the booking urgency, early bird offer and booking steps, or update the page for a confirmed future edition. Update the title and description to match.</p>
+<p class="meta"><b>Proof on the page:</b> La croisière dure 4 nuits, du 21 au 25 octobre 2026. Le navire part et revient à Palma de Majorque, en Espagne. L&#39;itinéraire inclut une escale à Marseille (France) et une journée à Barcelone (Espagne), offrant aux participants la possibilité de découvrir deux des plus belles villes méditerranéennes.</p>
+<p class="meta"><b>Validator:</b> The page dates the cruise to 21–25 October 2026, which is over two months before today (2026-12-29), yet it still urges visitors to book early and gives booking steps.</p>
+</article>
+<article>
+<p class="meta"><b class="high">high</b> stale on <a href="https://prommer.net/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/">/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/</a></p>
+<blockquote>A HYROX Budapest 2026 versenyt 2026. október 17-én, szombaton rendezik meg.</blockquote>
+<p>The race date (17 October 2026) has passed, but the whole page still presents it as upcoming. It tells visitors to set registration alerts, buy Early Bird tickets and book accommodation, and shows estimated prices as not yet published.</p>
+<p><b>Suggested fix:</b> Rewrite as a post-event page saying the 2026 race has taken place, with results or next-edition information. Remove or update the registration, pricing and booking advice, including in the meta description.</p>
+<p class="meta"><b>Proof on the page:</b> Állíts be regisztrációs értesítést a hyrox.com oldalon, és foglald le az Early Bird jegyet a regisztráció megnyitásának napján.</p>
+<p class="meta"><b>Validator:</b> The page dates the race 17 October 2026, which is before today (29 December 2026), yet it still tells readers to set registration alerts, buy Early Bird tickets and book accommodation.</p>
+</article>
+<article>
+<p class="meta"><b class="high">high</b> contradiction on <a href="https://prommer.net/id/training/hyrox/apa-itu-hyrox/">/id/training/hyrox/apa-itu-hyrox/</a></p>
+<blockquote>Halaman ini tidak mencantumkan harga pendaftaran Hyrox secara spesifik.</blockquote>
+<p>The page says it gives no registration price (and repeats this under &#39;berapa biaya pendaftaran hyrox&#39;), but the FAQ above states €65-150 (about Rp 1.2-2.6 million). Price-seeking visitors get conflicting answers.</p>
+<p><b>Suggested fix:</b> Rewrite both price answers to state the FAQ range (€65-150 / about Rp 1.2-2.6 million, varying by city, division and booking date), or merge them into the FAQ entry.</p>
+<p class="meta"><b>Proof on the page:</b> Pendaftaran race biasanya €65-150 (sekitar Rp 1.2-2.6 juta), tergantung kota, divisi, dan seberapa awal kamu daftar.</p>
+<p class="meta"><b>Validator:</b> Two FAQ answers say the page gives no specific registration price, while another FAQ answer on the same page states €65-150 (about Rp 1.2-2.6 million).</p>
+</article>
+<article>
+<p class="meta"><b class="high">high</b> contradiction on <a href="https://prommer.net/it/allenamento/hyrox/consigli/wall-balls-consigli/">/it/allenamento/hyrox/consigli/wall-balls-consigli/</a></p>
+<blockquote>25-15-10-5</blockquote>
+<p>This pacing scheme adds up to 55 reps, not the 100 the station requires. It appears in the pacing table and again in the FAQ, so an athlete following it would plan for far too few reps.</p>
+<p><b>Suggested fix:</b> Replace it in both places with a descending scheme that totals 100, such as 40-30-20-10.</p>
+<p class="meta"><b>Proof on the page:</b> Strategie comuni: 25-15-10-5, 4x25, 5x20 o 10x10 con brevi pause. La chiave sono le pause pianificate, non gli stop casuali per l&#39;esaurimento. Testa diversi schemi in allenamento per trovare quello che funziona per te.</p>
+<p class="meta"><b>Validator:</b> 25+15+10+5 equals 55, while the station requires 100 reps and the other schemes listed beside it total 100.</p>
+</article>
+<article>
+<p class="meta"><b class="high">high</b> stale on <a href="https://prommer.net/it/training/hyrox/crociera/">/it/training/hyrox/crociera/</a></p>
+<blockquote>Con soli 2.300 posti disponibili e una domanda molto elevata per questo evento storico, ti consigliamo di prenotare il prima possibile per beneficiare dello sconto early bird di 100 € e assicurarti la tua cabina.</blockquote>
+<p>The cruise ran from 21 to 25 October 2026, which is over as of 29 December 2026. The page still presents it as upcoming, with prices, an early bird discount, booking steps and a link to book.</p>
+<p><b>Suggested fix:</b> Add a clear notice at the top that the October 2026 cruise has taken place. Remove the booking urgency, early bird offer and booking steps, or update the page for a future edition if one is announced.</p>
+<p class="meta"><b>Proof on the page:</b> La crociera dura 4 notti, dal 21 al 25 ottobre 2026. La nave parte e ritorna a Palma di Maiorca, con una tappa a Marsiglia (Francia) e una giornata a Barcellona (Spagna), offrendo ai partecipanti l&#39;opportunità di scoprire due delle città più belle del Mediterraneo.</p>
+<p class="meta"><b>Validator:</b> The page dates the cruise 21–25 October 2026, which is past as of 29 December 2026, yet it still urges readers to book early and gives booking steps with no notice that the event is over.</p>
+</article>
+<article>
+<p class="meta"><b class="high">high</b> stale on <a href="https://prommer.net/ja/training/hyrox/cruise/">/ja/training/hyrox/cruise/</a></p>
+<blockquote>定員は約2,300名と限られており、アーリーバード特典は数量限定です。お早めにご予約ください。</blockquote>
+<p>The cruise ran 21–25 October 2026 and today is 29 December 2026, but the page still urges visitors to book early, lists early-bird prices, gives deposit and booking steps, and presents the event as upcoming. The title and description also offer it as bookable.</p>
+<p><b>Suggested fix:</b> Add a notice at the top that the October 2026 cruise has ended. Remove or archive the prices, booking steps and urgency wording, update the title and description, and link to a future edition only if one is confirmed.</p>
+<p class="meta"><b>Proof on the page:</b> 2026年10月21日〜25日にTUIクルーズのMein Schiff 4（全長295m）に乗って、</p>
+<p class="meta"><b>Validator:</b> The page dates the cruise to 21–25 October 2026, which is over two months before today (29 December 2026), yet it still urges early booking, offers early-bird prices and gives deposit steps as if the event were upcoming.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> stale on <a href="https://prommer.net/">/</a>, <a href="https://prommer.net/en/productivity/">/en/productivity/</a></p>
+<blockquote>Updated Oct 5, 2026, 8:43 PM UTC. Local dates: PDT. Refreshes weekly. This snapshot is over 8 days old.</blockquote>
+<p>The voice-versus-typing widget says it refreshes weekly, but its data stops at Oct 5, 2026, about 12 weeks ago. It still shows that last day as &quot;in progress&quot;.</p>
+<p><b>Suggested fix:</b> Restore the weekly data refresh, or hide the widget or label it as an archived snapshot until it updates.</p>
+<p class="meta"><b>Proof on the page:</b> Token share by Claude model, across the team&#39;s fleet + dev sessions, 10-19 – 12-28 — not dollar cost. sin only; hcm/muc/fue dev sessions not yet included. Trend (next to each name) is the change in share vs. the week before, in percentage points.</p>
+<p class="meta"><b>Validator:</b> The widget promises a weekly refresh but was last updated Oct 5, while other data on the same page runs to 12-28, so the refresh has evidently stopped for about 12 weeks; the automatic staleness warning does not fix that.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/cs/trenink/hyrox/co-je-hyrox/">/cs/trenink/hyrox/co-je-hyrox/</a></p>
+<blockquote>Otevřít - jednotlivé standardní hmotnosti. Nejoblíbenější divize. Většinou sem vstupují nováčci.</blockquote>
+<p>The Open division name was mistranslated as the Czech verb &quot;Otevřít&quot; (to open). Readers may not recognise the most popular division, which they need to pick when registering.</p>
+<p><b>Suggested fix:</b> Replace &quot;Otevřít&quot; with &quot;Open&quot;. While editing this list, also fix &quot;Čtyřhry - dvojic&quot; to &quot;Doubles - dvojice&quot; and &quot;Relé&quot; to &quot;Relay (štafeta)&quot;.</p>
+<p class="meta"><b>Proof on the page:</b> Hlavními divizemi jsou Open (standardní váhy, jednotlivci), Pro (těžší váhy, jednotlivci)</p>
+<p class="meta"><b>Validator:</b> The division list calls the Open division &quot;Otevřít&quot; (the verb &quot;to open&quot;), while the same page elsewhere names it &quot;Open&quot;, so this is a clear mistranslation.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/cs/trenink/hyrox/co-je-hyrox/">/cs/trenink/hyrox/co-je-hyrox/</a></p>
+<blockquote>Každá divize používá stejnou 8km trať a 8 stanovišť - mění se pouze váhy a počet sportovců.</blockquote>
+<p>The divisions section says the Adaptive division has modified movements and distances (&quot;s upravenými pohyby a vzdálenostmi&quot;), which contradicts the claim that only weights and athlete numbers change.</p>
+<p><b>Suggested fix:</b> Add the exception, e.g. &quot;Kromě divize Adaptive, která má upravené pohyby a vzdálenosti, se mění pouze váhy a počet sportovců.&quot;</p>
+<p class="meta"><b>Proof on the page:</b> Adaptivní - divize pro sportovce s tělesným nebo kognitivním postižením s upravenými pohyby a vzdálenostmi.</p>
+<p class="meta"><b>Validator:</b> The FAQ says every division uses the same course and stations with only weights and athlete numbers changing, but the Adaptive division is described as having modified movements and distances.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/cs/trenink/hyrox/co-je-hyrox/">/cs/trenink/hyrox/co-je-hyrox/</a></p>
+<blockquote>Celkový běh: 8 km. Celkový počet stanic: 8 km: 8. Celkový čas: obvykle 60-120 minut v závislosti na kondici a rozdělení.</blockquote>
+<p>The station count is garbled as &quot;8 km: 8&quot;, in the core explanation of the race format.</p>
+<p><b>Suggested fix:</b> Change to &quot;Celkový počet stanovišť: 8.&quot;</p>
+<p class="meta"><b>Proof on the page:</b> Celkový běh: 8 km. Celkový počet stanic: 8 km: 8.</p>
+<p class="meta"><b>Validator:</b> The station count reads &quot;8 km: 8&quot;, which is visibly garbled text in the core description of the race format.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/cs/trenink/hyrox/co-je-hyrox/">/cs/trenink/hyrox/co-je-hyrox/</a></p>
+<blockquote>Užitečným výchozím bodem jeKalkulačka HYROX odhadnout cílové rozdělení a časy stanic pro dosažení cíle.</blockquote>
+<p>The sentence is ungrammatical and is missing a space before the calculator link. The same missing space occurs in &quot;celýPorovnání&quot;.</p>
+<p><b>Suggested fix:</b> Change to &quot;Užitečným výchozím bodem je Kalkulačka HYROX, která odhadne cílové mezičasy a časy na stanovištích.&quot; Also add the space in &quot;celé Porovnání HYROX vs CrossFit&quot;.</p>
+<p class="meta"><b>Proof on the page:</b> Užitečným výchozím bodem je&lt;a href=&quot;/en/training/calculators/hyrox-calculator/&quot; data-astro-cid-5fnybvbd&gt;Kalkulačka HYROX&lt;/a&gt; odhadnout cílové rozdělení a časy stanic pro dosažení cíle.</p>
+<p class="meta"><b>Validator:</b> The HTML has no space between &quot;je&quot; and the calculator link, and the sentence is ungrammatical because &quot;odhadnout&quot; follows the link name with no connecting words.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/en/newsletter/">/en/newsletter/</a></p>
+<blockquote>Get Tom&#39;s weekly ctaio.dev newsletter — trending AI &amp; tech stories with hands-on takes, every Wednesday</blockquote>
+<p>The contact form says the weekly ctaio.dev newsletter arrives every Wednesday, but the rest of this page says CTAIO Weekly is delivered every Monday (&quot;Free every Monday&quot;). Visitors can&#39;t tell which day to expect it, or whether these are two different newsletters.</p>
+<p><b>Suggested fix:</b> If they are the same newsletter, use the correct send day in both places. If they are different, name each one clearly so the two schedules don&#39;t appear to conflict.</p>
+<p class="meta"><b>Proof on the page:</b> Free every Monday. Unsubscribe anytime.</p>
+<p class="meta"><b>Validator:</b> The page is titled CTAIO Weekly and promises delivery every Monday, while the form on the same page offers Tom&#39;s weekly ctaio.dev newsletter every Wednesday, and nothing says these are different newsletters, so the owner should align the day or distinguish the two.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/en/productivity/">/en/productivity/</a></p>
+<blockquote>Every other data-backed section on this site — the commit lanes, the training load, the weight and body-fat charts — runs on real logged data, not narrative. This pillar will work the same way once there&#39;s something real to show. Nothing here is backfilled or estimated. The chart goes live when the tracking does.</blockquote>
+<p>This says the pillar has no tracked data or chart yet. The same page already shows a live voice-versus-typing chart with daily values, and refers to measured sleep data and an existing pillar chart.</p>
+<p><b>Suggested fix:</b> Remove or rewrite this paragraph to reflect the charts and data already published, and say which measurements are still pending.</p>
+<p class="meta"><b>Proof on the page:</b> What we know: Sleep source checked October 5: 78 nights with score and duration over the endpoint&#39;s July 7–October 5 window (91 inclusive dates). The existing pillar chart uses the last logged night per week, not a weekly average. Productivity effects have not been established.</p>
+<p class="meta"><b>Validator:</b> The closing note says this pillar has nothing real to chart yet, but the same page shows a voice-versus-typing chart built from logged data and also mentions an existing pillar chart.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/en/training/">/en/training/</a></p>
+<blockquote>IRONMAN 70.3 Ha Long Bay 2027</blockquote>
+<p>The race calendar lists both this race and &quot;Ha Long Olympic&quot; on 21 March 2027, both marked planned. One athlete would not normally be able to race both distances on the same day.</p>
+<p><b>Suggested fix:</b> Keep only the race actually entered, or mark one as an alternative. If a date is wrong, correct it.</p>
+<p class="meta"><b>Proof on the page:</b> Ha Long Olympic</p>
+<p class="meta"><b>Validator:</b> The race calendar lists an Olympic-distance race and a 70.3 race in Ha Long on the same date, both as planned, with nothing saying they are alternatives, and one athlete would not normally race both.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> metadata on <a href="https://prommer.net/es/entrenamiento/calculadoras/carrera/pasos-a-distancia/">/es/entrenamiento/calculadoras/carrera/pasos-a-distancia/</a></p>
+<blockquote>Convierte pasos a km y km a pasos al instante. Introduce tus pasos y obtén el equivalente en metros, kilómetros o millas. Gratis, sin registro.</blockquote>
+<p>The description and intro promise km-to-steps conversion and results in metres, but the calculator only takes steps and stride length and shows kilometres and miles.</p>
+<p><b>Suggested fix:</b> Add a km-to-steps mode and a metres output, or change the text to &quot;Convierte pasos a kilómetros y millas al instante&quot;.</p>
+<p class="meta"><b>Validator:</b> The description promises km-to-steps conversion and results in metres, but the calculator only has steps and stride length inputs and only km and miles outputs.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/es/training/hyrox/crucero/">/es/training/hyrox/crucero/</a>, <a href="https://prommer.net/fr/training/hyrox/croisiere/">/fr/training/hyrox/croisiere/</a>, <a href="https://prommer.net/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/">/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/</a>, <a href="https://prommer.net/it/allenamento/hyrox/consigli/wall-balls-consigli/">/it/allenamento/hyrox/consigli/wall-balls-consigli/</a>, <a href="https://prommer.net/pt/training/hyrox/treino/lisboa/">/pt/training/hyrox/treino/lisboa/</a>, <a href="https://prommer.net/id/training/hyrox/apa-itu-hyrox/">/id/training/hyrox/apa-itu-hyrox/</a>, <a href="https://prommer.net/it/training/hyrox/crociera/">/it/training/hyrox/crociera/</a>, <a href="https://prommer.net/ja/training/hyrox/cruise/">/ja/training/hyrox/cruise/</a></p>
+<blockquote>Use our pace calculator to plan your running and station times based on your goal finish time.</blockquote>
+<p>The Spanish page has whole blocks in English: this calculator promo, the tips box (&quot;Get the 5 hidden tips to crush your HYROX time&quot;), the newsletter prompts and the contact form. The &quot;Open Calculator&quot; button also leads to the English calculator.</p>
+<p><b>Suggested fix:</b> Translate these blocks into Spanish and point the button to the Spanish calculator (/es/entrenamiento/calculadoras/hyrox/calculadora-pace/).</p>
+<p class="meta"><b>Validator:</b> The page is declared Spanish, yet the calculator promo, tips box, newsletter prompts and contact form are in English, and the calculator button points to an /en/ URL.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/fi/harjoittelu/hyrox/mika-on-hyrox/">/fi/harjoittelu/hyrox/mika-on-hyrox/</a></p>
+<blockquote>100m hiekkasäkki keuhkot - kävelylenkkejä hiekkasäkillä (30kg miehet, 20kg naiset)</blockquote>
+<p>&quot;Lunges&quot; has been mistranslated as &quot;keuhkot&quot; (the lungs, the organ), and the explanation says &quot;walking loops/jogs&quot; (kävelylenkkejä). Readers can&#39;t tell that this station is sandbag lunges.</p>
+<p><b>Suggested fix:</b> Change to &quot;100m hiekkasäkkiaskelkyykyt - askelkyykkykävely hiekkasäkki harteilla (30kg miehet, 20kg naiset)&quot;, and replace &quot;lungit&quot; in the training section with &quot;askelkyykyt&quot;.</p>
+<p class="meta"><b>Validator:</b> &quot;Keuhkot&quot; means the lungs (the organ), so the sandbag lunge station is mistranslated, and &quot;kävelylenkkejä&quot; (walks) does not make the exercise clear.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/fi/harjoittelu/hyrox/mika-on-hyrox/">/fi/harjoittelu/hyrox/mika-on-hyrox/</a></p>
+<blockquote>Avaa - yksittäiset, vakiopainot. Suosituin jako. Useimmat ensikertalaiset osallistuvat tähän.</blockquote>
+<p>Division names are machine-mistranslated. &quot;Open&quot; appears as &quot;Avaa&quot; (the verb &quot;to open&quot;), Relay as &quot;Rele&quot; (an electrical relay) and Doubles as &quot;Kaksinpelit&quot; (singles matches in racket sports). The FAQ also calls divisions &quot;toimialat&quot; (business sectors).</p>
+<p><b>Suggested fix:</b> Use &quot;Open&quot;, &quot;Viesti (Relay)&quot; and &quot;Parikisa (Doubles)&quot;, and change the FAQ question to &quot;Mitkä ovat HYROXin sarjat?&quot;.</p>
+<p class="meta"><b>Proof on the page:</b> Tärkeimmät divisioonat ovat Open (vakiopainot, yksilö), Pro (raskaammat painot, yksilö), Doubles (parit vuorottelevat), Relay (4 hengen joukkueet)</p>
+<p class="meta"><b>Validator:</b> The division names are mistranslated (&quot;Avaa&quot; is the verb &quot;open&quot;, &quot;Rele&quot; is an electrical relay), and they conflict with the &quot;Open&quot; and &quot;Relay&quot; names used elsewhere on the page.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/fi/harjoittelu/hyrox/mika-on-hyrox/">/fi/harjoittelu/hyrox/mika-on-hyrox/</a></p>
+<blockquote>Mikä on HYROX? Kuntokilpailu selitetty (2026 Definitive Guide)</blockquote>
+<p>The Finnish page has English text in its title and headline. Other blocks are also untranslated, including the stat labels (&quot;Typical Finish&quot;, &quot;Founded&quot;), &quot;Frequently Asked Questions&quot; and the &quot;Calculate Your HYROX Splits&quot; section.</p>
+<p><b>Suggested fix:</b> Translate these into Finnish, for example &quot;Mikä on HYROX? Kuntokilpailu selitettynä (opas 2026)&quot;.</p>
+<p class="meta"><b>Validator:</b> The Finnish page leaves English text in its title, headline, stat labels and section headings.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> metadata on <a href="https://prommer.net/fi/harjoittelu/hyrox/mika-on-hyrox/">/fi/harjoittelu/hyrox/mika-on-hyrox/</a></p>
+<blockquote>This page is written and updated in English first — the English version may contain more recent information. Read the English version →</blockquote>
+<p>The page content is Finnish, but the page declares its language as &quot;en&quot;. This can mislead browsers, screen readers and search engines. The language notice itself is also shown in English to Finnish readers.</p>
+<p><b>Suggested fix:</b> Set the HTML lang attribute to &quot;fi&quot; and translate the notice into Finnish.</p>
+<p class="meta"><b>Proof on the page:</b> LANG: en</p>
+<p class="meta"><b>Validator:</b> The page declares its language as English although the article body is in Finnish, which misleads screen readers and search engines.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/fr/entrainement/calculateurs/course/pas-en-distance/">/fr/entrainement/calculateurs/course/pas-en-distance/</a></p>
+<blockquote>Convertit vos pas en kilomètres et vos kilomètres en pas instantanément. Entrez votre nombre de pas ou une distance et obtenez l&#39;équivalent. Gratuit.</blockquote>
+<p>The intro and meta description promise conversion both ways and entry of a distance. The calculator only shows inputs for steps and stride length, with distance as output.</p>
+<p><b>Suggested fix:</b> Add a distance-to-steps input, or remove the km-to-steps claim from the intro and meta description.</p>
+<p class="meta"><b>Proof on the page:</b> Pas
+Longueur de foulée (m)
+Calculer</p>
+<p class="meta"><b>Validator:</b> The intro promises conversion in both directions and entry of a distance, but the calculator offers only steps and stride length as inputs and returns distance in km and miles.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> dead-cta on <a href="https://prommer.net/fr/training/hyrox/croisiere/">/fr/training/hyrox/croisiere/</a></p>
+<blockquote>Entraînement HYROX Lyon Préparez-vous à HYROX dans la capitale des Gaules Lire la suite → Entraînement HYROX Toulouse Guide d&#39;entraînement HYROX à Toulouse Lire la suite →</blockquote>
+<p>The Lyon and Toulouse cards show &quot;Lire la suite&quot; but have no link in the page&#39;s link list. Only the Paris card is linked.</p>
+<p><b>Suggested fix:</b> Link both cards to their guides, or remove them until the guides are published.</p>
+<p class="meta"><b>Proof on the page:</b> &lt;span class=&quot;card-title&quot; data-astro-cid-twjzurdo&gt;HYROX Lyon&lt;/span&gt; &lt;span class=&quot;card-description&quot; data-astro-cid-twjzurdo&gt;Préparez-vous à HYROX dans la capitale des Gaules&lt;/span&gt; &lt;span class=&quot;card-link&quot; data-astro-cid-twjzurdo&gt;Lire la suite →&lt;/span&gt;</p>
+<p class="meta"><b>Validator:</b> The Lyon and Toulouse cards show &quot;Lire la suite →&quot; but are plain spans with no href or click handler, unlike the linked Paris card.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/">/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/</a></p>
+<blockquote>ahol a verseny előtti héten szánkózhatsz, síergométert használhatsz és wall-ball gyakorlatokat végezhetsz.</blockquote>
+<p>&quot;Szánkózhatsz&quot; means going tobogganing on snow. It is a mistranslation of HYROX sled training.</p>
+<p><b>Suggested fix:</b> Replace it with &quot;szánhúzást és szántolást gyakorolhatsz&quot;.</p>
+<p class="meta"><b>Validator:</b> In Hungarian &quot;szánkózhatsz&quot; means riding a sledge for fun on snow, so it is a mistranslation of the sled push and pull training meant here.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/id/training/hyrox/apa-itu-hyrox/">/id/training/hyrox/apa-itu-hyrox/</a></p>
+<blockquote>Kategori usia — Dalam Open dan Pro, atlet bertanding di lima rentang usia (Under 25, 25-29, 30-34, ... 70+). Beban sama; klasemen terpisah.</blockquote>
+<p>It says there are five age ranges, but the listed sequence from Under 25 through 70+ in five-year steps (as the FAQ also describes) gives far more than five.</p>
+<p><b>Suggested fix:</b> Remove &#39;lima&#39; or replace it with the correct number of age groups.</p>
+<p class="meta"><b>Proof on the page:</b> kategori usia (dalam tiap divisi, biasanya rentang 5 tahun dari Under 25 sampai 70+)</p>
+<p class="meta"><b>Validator:</b> Five-year bands running from Under 25 to 70+ make far more than the five age ranges claimed.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> dead-cta on <a href="https://prommer.net/id/training/hyrox/apa-itu-hyrox/">/id/training/hyrox/apa-itu-hyrox/</a></p>
+<blockquote>Tool Kalkulator Pace Hyrox Hitung target split dan station times untuk goal time kamu Baca selengkapnya →</blockquote>
+<p>The calculator card shows &#39;Baca selengkapnya →&#39;, but no matching link appears among the page&#39;s links, unlike the other cards beside it. The in-text mention of the calculator has no link either.</p>
+<p><b>Suggested fix:</b> Link the card and the in-text mention to the HYROX pace calculator.</p>
+<p class="meta"><b>Proof on the page:</b> &lt;/a&gt;&lt;span class=&quot;related-card&quot; data-astro-cid-twjzurdo&gt; &lt;span class=&quot;card-category&quot; data-astro-cid-twjzurdo&gt;Tool&lt;/span&gt;</p>
+<p class="meta"><b>Validator:</b> The calculator card shows &#39;Baca selengkapnya →&#39; but is a plain span with no href or click handler, unlike the neighbouring cards, which are links.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> contradiction on <a href="https://prommer.net/it/allenamento/hyrox/consigli/wall-balls-consigli/">/it/allenamento/hyrox/consigli/wall-balls-consigli/</a></p>
+<blockquote>&lt;3:00</blockquote>
+<p>The &quot;Tempi Target 2026&quot; table puts elite at under 3:00 and intermediate at 3:30-5:00, leaving 3:00-3:30 unassigned. The earlier table and the FAQ give elite as 3:00-3:30 for men.</p>
+<p><b>Suggested fix:</b> Keep one set of target times, or align the 2026 table with the earlier table and FAQ.</p>
+<p class="meta"><b>Proof on the page:</b> Gli atleti élite finiscono in 3:00-3:30. Tempi competitivi: 4:00-5:00. La maggior parte degli amatori impiega 5:00-7:00. Ricorda che è dopo altre 7 stazioni e 8km di corsa: i tempi sono più lenti rispetto a quando sei fresco.</p>
+<p class="meta"><b>Validator:</b> The later table gives elite as under 3:00 and leaves 3:00-3:30 unassigned, which conflicts with the FAQ and the earlier table giving elite as 3:00-3:30 (men).</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/pt/">/pt/</a></p>
+<blockquote>Recently Published</blockquote>
+<p>The Portuguese page shows the featured content block in English, including this heading, &quot;Show featured content&quot;, the &quot;Tech Guides / Training / Tools&quot; labels and the article titles. Unlike the video, the block has no note saying the content is in English.</p>
+<p><b>Suggested fix:</b> Translate the headings and buttons into Portuguese (e.g. &quot;Publicados recentemente&quot;, &quot;Mostrar conteúdo em destaque&quot;). Translate the article titles too, or mark those links as English-only.</p>
+<p class="meta"><b>Proof on the page:</b> Show featured content ↓</p>
+<p class="meta"><b>Validator:</b> The page is declared and written in Portuguese, yet the block&#39;s interface text such as &quot;Recently Published&quot; and &quot;Show featured content&quot; is left in English; English article titles could be justified by their /en/ targets, but these headings and controls are untranslated.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> language on <a href="https://prommer.net/pt/treinamento/calculadoras/zonas-treinamento/">/pt/treinamento/calculadoras/zonas-treinamento/</a></p>
+<blockquote>Get personalized training zones, race predictions, and performance insights with our free calculators.</blockquote>
+<p>The Portuguese page has a whole promotional block in English (&quot;Ready to Train Smarter?&quot;, this sentence and the buttons &quot;Start Free Training Analysis&quot; and &quot;View All Calculators&quot;). Newsletter prompts such as &quot;Science-backed training tips in your inbox&quot; are also in English.</p>
+<p><b>Suggested fix:</b> Translate the promotional and newsletter blocks into Portuguese, and note where a button leads to an English page.</p>
+<p class="meta"><b>Validator:</b> The page is declared pt-BR with Portuguese body text, yet the static HTML contains a whole promotional block and newsletter prompts in English.</p>
+</article>
+<article>
+<p class="meta"><b class="medium">medium</b> dead-cta on <a href="https://prommer.net/pt/treinamento/calculadoras/zonas-treinamento/">/pt/treinamento/calculadoras/zonas-treinamento/</a></p>
+<blockquote>Training HYROX Nutrition Strategy Optimize your race day nutrition Leia mais →</blockquote>
+<p>This related-content card shows &quot;Leia mais →&quot; but has no matching link in the page&#39;s link list, unlike the other two cards. Clicking it appears to lead nowhere.</p>
+<p><b>Suggested fix:</b> Link the card to the HYROX nutrition article, or remove the card if the article does not exist.</p>
+<p class="meta"><b>Proof on the page:</b> &lt;span class=&quot;related-card&quot; data-astro-cid-twjzurdo&gt; &lt;span class=&quot;card-category&quot; data-astro-cid-twjzurdo&gt;Training&lt;/span&gt; &lt;span class=&quot;card-title&quot; data-astro-cid-twjzurdo&gt;HYROX Nutrition Strategy&lt;/span&gt;</p>
+<p class="meta"><b>Validator:</b> The third related card is a plain span with no href or click handler, but it shows &quot;Leia mais →&quot; like the two linked cards.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> placeholder on <a href="https://prommer.net/">/</a></p>
+<blockquote>Token share by Claude model, across the team&#39;s fleet + dev sessions, 10-19 – 12-28 — not dollar cost. sin only; hcm/muc/fue dev sessions not yet included.</blockquote>
+<p>An internal working note with unexplained codes (&quot;sin&quot;, &quot;hcm/muc/fue&quot;) and &quot;not yet included&quot; is visible to visitors.</p>
+<p><b>Suggested fix:</b> Replace it with a plain statement such as &quot;Covers one location only; other dev sessions are not included&quot;, or remove it.</p>
+<p class="meta"><b>Proof on the page:</b> Token share by Claude model, across the team&#39;s fleet + dev sessions, 10-19 – 12-28 — not dollar cost. sin only; hcm/muc/fue dev sessions not yet included. Trend (next to each name) is the change in share vs. the week before, in percentage points.</p>
+<p class="meta"><b>Validator:</b> The public caption exposes internal shorthand (&quot;sin&quot;, &quot;hcm/muc/fue&quot;) and a pending-data note that visitors cannot understand, since the page never explains these codes.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> language on <a href="https://prommer.net/de/">/de/</a></p>
+<blockquote>© 2026 Thomas Prommer. All rights reserved.</blockquote>
+<p>The footer rights notice is in English on the German page.</p>
+<p><b>Suggested fix:</b> Change it to &quot;© 2026 Thomas Prommer. Alle Rechte vorbehalten.&quot;</p>
+<p class="meta"><b>Validator:</b> The page is declared German and its footer headings and links are translated, but the rights notice was left in English.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> contradiction on <a href="https://prommer.net/en/press/speaking/">/en/press/speaking/</a></p>
+<blockquote>Explore 290+ Technology Expertise Areas</blockquote>
+<p>The heading says 290+ expertise areas, but the list directly below shows &quot;844 of 844 technologies&quot;, and the category counts also add up to 844.</p>
+<p><b>Suggested fix:</b> Update the heading to match the list, for example &quot;Explore 840+ Technology Expertise Areas&quot;, or explain what the 290+ figure counts.</p>
+<p class="meta"><b>Proof on the page:</b> 844 of 844 technologies</p>
+<p class="meta"><b>Validator:</b> The summary advertises 290+ expertise areas while the list it opens counts 844 technologies (matching the category totals), so the headline figure is clearly stale and badly understates the list, even though &quot;290+&quot; is not literally false.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> language on <a href="https://prommer.net/es/entrenamiento/calculadoras/carrera/pasos-a-distancia/">/es/entrenamiento/calculadoras/carrera/pasos-a-distancia/</a></p>
+<blockquote>— Distance (miles)</blockquote>
+<p>The miles result label is in English, while the kilometre label is in Spanish.</p>
+<p><b>Suggested fix:</b> Change it to &quot;Distancia (millas)&quot;.</p>
+<p class="meta"><b>Proof on the page:</b> &lt;span class=&quot;result-label&quot; data-astro-cid-7xiqpzsc&gt;Distance (miles)&lt;/span&gt;</p>
+<p class="meta"><b>Validator:</b> The miles result label is hard-coded in English next to the Spanish kilometre label on a Spanish page.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> stale on <a href="https://prommer.net/es/training/hyrox/crucero/">/es/training/hyrox/crucero/</a></p>
+<blockquote>Open Calculator View 2026 Calendar</blockquote>
+<p>The page still promotes a 2026 calendar on 29 December 2026, when the year is almost over. No link for &quot;View 2026 Calendar&quot; appears in the page&#39;s link list, so it may also lead nowhere.</p>
+<p><b>Suggested fix:</b> Replace it with a working link to the 2027 calendar, in Spanish, or remove it.</p>
+<p class="meta"><b>Proof on the page:</b> &lt;span class=&quot;cta-button-secondary&quot; data-cta-id=&quot;article_cta_urgency_secondary&quot; data-astro-cid-xzblbmk4&gt; View 2026 Calendar &lt;/span&gt;</p>
+<p class="meta"><b>Validator:</b> &quot;View 2026 Calendar&quot; is styled as a button but is a span with no href and only a tracking attribute, so it shows no sign of working, and it promotes the 2026 calendar with only days left in the year.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> contradiction on <a href="https://prommer.net/fr/training/hyrox/croisiere/">/fr/training/hyrox/croisiere/</a></p>
+<blockquote>Le paiement s&#39;effectue en deux fois : 35 % à la réservation, puis 65 % du solde 30 jours avant le départ.</blockquote>
+<p>&quot;65 % du solde&quot; means 65% of the remaining balance, which would leave part of the price unpaid. Elsewhere the page says the balance itself is the remaining 65%.</p>
+<p><b>Suggested fix:</b> Replace with &quot;35 % à la réservation, puis le solde de 65 % 30 jours avant le départ.&quot;</p>
+<p class="meta"><b>Proof on the page:</b> Le paiement se fait en deux fois : 35 % à la réservation, puis 65 % restants 30 jours avant le départ.</p>
+<p class="meta"><b>Validator:</b> &quot;65 % du solde&quot; literally means 65% of the remaining balance, which conflicts with the FAQ and booking steps saying the remaining 65% of the price is due, so the payment terms need correcting.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> language on <a href="https://prommer.net/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/">/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/</a></p>
+<blockquote>Páros (főenként)</blockquote>
+<p>&quot;Főenként&quot; is a misspelling in the ticket price table. The intended meaning is &quot;per person&quot;.</p>
+<p><b>Suggested fix:</b> Change it to &quot;Páros (fejenként)&quot;, and change &quot;Relay (fő/fő)&quot; to &quot;Váltó (fejenként)&quot;.</p>
+<p class="meta"><b>Validator:</b> &quot;Főenként&quot; is not a correct Hungarian word; the per-person meaning calls for a form such as &quot;fejenként&quot; or &quot;személyenként&quot;.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> contradiction on <a href="https://prommer.net/id/training/hyrox/apa-itu-hyrox/">/id/training/hyrox/apa-itu-hyrox/</a></p>
+<blockquote>Total waktu: biasanya 60-120 menit, tergantung kondisi dan kategori.</blockquote>
+<p>The typical finish time is given as 60-120 minutes here, but as 60-90 minutes in the headline stats (&#39;Finish khas&#39;) and in the &#39;apa itu event hyrox&#39; answer.</p>
+<p><b>Suggested fix:</b> Use one typical range everywhere, or label 60-90 minutes as the competitive range and 90-120 minutes as the beginner range.</p>
+<p class="meta"><b>Proof on the page:</b> Waktu finish khas berkisar 60-90 menit tergantung kondisi dan kategori.</p>
+<p class="meta"><b>Validator:</b> The page gives the typical finish time as 60-120 minutes in the format section but as 60-90 minutes in the headline stats and one FAQ answer.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> language on <a href="https://prommer.net/it/training/hyrox/crociera/">/it/training/hyrox/crociera/</a></p>
+<blockquote>Il traghetto dispone di ampi spazi esterni e interni adattati per le zone di allenamento HYROX.</blockquote>
+<p>The Mein Schiff 4 is a cruise ship, but this sentence calls it a &quot;traghetto&quot; (ferry).</p>
+<p><b>Suggested fix:</b> Replace &quot;Il traghetto&quot; with &quot;La nave&quot;.</p>
+<p class="meta"><b>Proof on the page:</b> La Crociera HYROX 2026 si svolge a bordo del Mein Schiff 4, gestito da TUI Cruises. Questa nave di 295 metri di lunghezza può ospitare fino a 2.500 passeggeri, con una capacità limitata a 2.300 atleti per questo evento speciale. Il traghetto dispone di ampi spazi esterni e interni adattati per le zone di allenamento HYROX.</p>
+<p class="meta"><b>Validator:</b> The Mein Schiff 4 is presented throughout as a cruise ship, so calling it a &quot;traghetto&quot; (ferry) is a wrong word that the owner should replace with &quot;nave&quot;.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> contradiction on <a href="https://prommer.net/pt/training/hyrox/treino/lisboa/">/pt/training/hyrox/treino/lisboa/</a></p>
+<blockquote>Os planos de CrossFit em Lisboa variam entre 80€ e 120€ por mês, com drop-in diário entre 15€ e 20€.</blockquote>
+<p>The FAQ gives 80€ as the lowest CrossFit monthly price, but the page lists CrossFit Almada at 70-90€/month.</p>
+<p><b>Suggested fix:</b> Change the FAQ range to 70€-120€.</p>
+<p class="meta"><b>Proof on the page:</b> CrossFit Almada (Margem Sul): A opção mais acessível na área metropolitana. Equipamento funcional completo, comunidade acolhedora. Fácil acesso pela Ponte 25 de Abril ou ferry de Cacilhas. Boa alternativa para quem vive na margem sul e quer evitar o trânsito para Lisboa. Mensalidade: 70-90€/mês. Drop-in: 15€.</p>
+<p class="meta"><b>Validator:</b> The FAQ sets the CrossFit monthly range in Lisbon at 80€ to 120€, but the page offers CrossFit Almada, also presented as a Lisbon option, at 70-90€.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> contradiction on <a href="https://prommer.net/pt/training/hyrox/treino/lisboa/">/pt/training/hyrox/treino/lisboa/</a></p>
+<blockquote>O CrossFit Oeiras tem formato semelhante. Abertas a não-membros mediante pagamento de drop-in (20€).</blockquote>
+<p>This gives a 20€ drop-in for the simulations, including at CrossFit Oeiras, whose listing says the drop-in is 18€.</p>
+<p><b>Suggested fix:</b> State the drop-in for each box (CrossFit Lisbon 20€, CrossFit Oeiras 18€), or confirm that simulations have a separate 20€ price.</p>
+<p class="meta"><b>Proof on the page:</b> CrossFit Oeiras (Linha de Cascais): Grande espaço com mais de 500m² e equipamento completo. Zona outdoor para treino ao ar livre. Comunidade forte com atletas competitivos. Programas de endurance e HYROX prep. Boa acessibilidade de carro com estacionamento gratuito. Perto da praia para treinos de recuperação. Mensalidade: 80-100€/mês. Drop-in: 18€.</p>
+<p class="meta"><b>Validator:</b> The simulation text gives a 20€ drop-in covering CrossFit Oeiras as well, while the Oeiras listing states its drop-in is 18€.</p>
+</article>
+<article>
+<p class="meta"><b class="low">low</b> language on <a href="https://prommer.net/pt/treinamento/calculadoras/zonas-treinamento/">/pt/treinamento/calculadoras/zonas-treinamento/</a></p>
+<blockquote>Tools Training Zones Calculator Calculate your heart rate and pace zones Leia mais →</blockquote>
+<p>The cards under &quot;Continue treinando&quot; have English titles and descriptions with Portuguese &quot;Leia mais&quot; links, so visitors get mixed languages and no notice that the destinations are in English.</p>
+<p><b>Suggested fix:</b> Translate the card titles and descriptions and mark the destinations as &quot;(inglês)&quot;.</p>
+<p class="meta"><b>Proof on the page:</b> Abrir calculadora de zonas (inglês) →</p>
+<p class="meta"><b>Validator:</b> The related cards mix English titles and descriptions with Portuguese &quot;Leia mais&quot; and link to /en/ pages without the &quot;(inglês)&quot; notice the page uses on its main calculator link.</p>
+</article>
+<h2>Checks made by code (1)</h2>
+<details><summary>Duplicate description (1)</summary><ul><li><a href="https://prommer.net/en/tech/profile/">/en/tech/profile/</a>: Same as https://prommer.net/en/about-thomas-prommer/</li></ul></details>
+<h2>Rejected findings (10)</h2>
+<details><summary>Show what the validation step removed, and why</summary><ul><li><a href="https://prommer.net/">/</a>: "Weekly steps, 30 Oct 2025 – 28 Oct 2026 before the crash after surgery pre-crash average (≈97k/week)"<br>Claim: The step chart says &quot;Every week from Garmin&quot; and quotes a &quot;latest week&quot;, but the data ends on 28 Oct 2026, two months ago.<br><b>Rejected (validator-agent):</b> The chart states its exact date range and illustrates a recovery story that ends in October, so &quot;latest week&quot; reads as the last week of that dated period and is not a stale claim about the present.</li>
+<li><a href="https://prommer.net/cs/trenink/hyrox/co-je-hyrox/">/cs/trenink/hyrox/co-je-hyrox/</a>: "Mistrovství světa se každoročně střídá mezi jednotlivými městy; ročník 2026 se koná v Chicagu."<br>Claim: As of 29 December 2026 the page still describes the 2026 World Championships in the present tense, although the 2025-2026 season it refers to is over.<br><b>Rejected (validator-agent):</b> The page gives no date for the 2026 World Championships, so showing that the present tense is outdated relies on knowing when the event took place.</li>
+<li><a href="https://prommer.net/de/">/de/</a>: "Road to Ironman Challenge Roth 2026"<br>Claim: The page features this under race preparation as current content, but Challenge Roth is a summer race, so the 2026 edition is already over.<br><b>Rejected (validator-agent):</b> The page gives no date for Challenge Roth, so calling it over relies on outside knowledge, and an article about preparing for a 2026 race can reasonably stay featured during 2026.</li>
+<li><a href="https://prommer.net/de/">/de/</a>: "HYROX 2026 Race Calendar"<br>Claim: The featured race calendar is for 2026, which ends in a few days.<br><b>Rejected (validator-agent):</b> On 2026-12-29 the year 2026 has not ended, so a 2026 race calendar is not yet provably out of date.</li>
+<li><a href="https://prommer.net/en/about-thomas-prommer/">/en/about-thomas-prommer/</a>: "Since 2021, he has advised primarily Fortune 500 companies and other global enterprises and taken interim technology leadership assignments."<br>Claim: The same paragraph says he was Global SVP Engineering at adidas from 2020 to 2022. Read together, he was advising other enterprises and taking interim leadership roles while still in that full-time position, so one of the dates looks wrong or needs explaining.<br><b>Rejected (validator-agent):</b> The overlap between 2021 and 2022 is not a contradiction, since advisory work and interim assignments can run alongside or begin during a full-time role that ended in 2022, and nothing on the page says either date is wrong.</li>
+<li><a href="https://prommer.net/en/press/speaking/">/en/press/speaking/</a>: "Has actually been a CTO at Fortune 500 scale. Led 1,000+ engineers at Adidas. Built technology organizations from scratch at Sweetgreen. The insights come from doing the work."<br>Claim: The page says Thomas has been a CTO at Fortune 500 scale, but the roles it lists are SVP Engineering at Adidas, CIO at Sweetgreen and VP Engineering &amp; President, Platform Strategy at Huge. No Fortune 500 CTO role appears, which could damage trust with event organizers.<br><b>Rejected (validator-agent):</b> The listed roles do not include a CTO title, but the page never says they are a complete career history or that he was not a CTO, and &quot;CTO at Fortune 500 scale&quot; can loosely describe the SVP Engineering role leading 1,000+ engineers, so no contradiction is proven.</li>
+<li><a href="https://prommer.net/en/training/">/en/training/</a>: "Recent Results"<br>Claim: The newest result shown under &quot;Recent Results&quot; is from December 2025, more than a year before today (29 December 2026).<br><b>Rejected (validator-agent):</b> The results are clearly dated and nothing on the page shows any newer race, so they may well still be the most recent ones, and calling the section stale depends on facts the page does not give.</li>
+<li><a href="https://prommer.net/fi/harjoittelu/hyrox/mika-on-hyrox/">/fi/harjoittelu/hyrox/mika-on-hyrox/</a>: "Kaudella 2025-2026 järjestetään tapahtumia yli 60 kaupungissa, joissa on satoja tuhansia urheilijoita."<br>Claim: The 2025-2026 season is described as current, but as of late December 2026 it has ended. The &quot;2026&quot; references in the title, benchmarks and city list will also be out of date within days.<br><b>Rejected (validator-agent):</b> The page does not say when the 2025-2026 season ends, the sentence sits in an article dated April 2026, and the 2026 references are not yet out of date.</li>
+<li><a href="https://prommer.net/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/">/hu/edzes/hyrox/versenyek/hyrox-budapest-2026/</a>: "Hungexpo-ban, Magyarország legnagyobb kiállítási központjában, az Albertirsai úton, Pest keleti részén (X/XIV. kerület)."<br>Claim: The FAQ gives the venue district as X/XIV, while the details table gives the address as district X (Kőbánya), postcode 1101.<br><b>Rejected (validator-agent):</b> &quot;X/XIV. kerület&quot; reads as a loose description of the area in eastern Pest around the venue, which does not clearly conflict with the exact address in district X given in the table.</li>
+<li><a href="https://prommer.net/pt/training/hyrox/treino/lisboa/">/pt/training/hyrox/treino/lisboa/</a>: "Para orçamentos mais baixos, ginásios como Fitness Hut (30-45€/mês), Holmes Place, Solinca e Virgin Active têm SkiErg e área funcional em unidades selecionadas."<br>Claim: The gym descriptions mention SkiErg only for Holmes Place and Fitness Hut, not for Solinca or Virgin Active. Virgin Active (60-90€/month) is also presented here as a lower-budget option.<br><b>Rejected (validator-agent):</b> Not mentioning SkiErg in the Solinca and Virgin Active descriptions does not contradict the FAQ, and calling these gyms cheaper than CrossFit boxes agrees with the page&#39;s own statement that conventional gyms cost less.</li></ul></details>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "name": "prommer-site-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --test",
+    "build": "tsc -p tsconfig.build.json",
+    "qa": "node src/main.ts",
+    "eval": "node eval/validator.ts"
+  },
+  "dependencies": {
+    "node-html-parser": "^9.0.25"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
+  }
+}
